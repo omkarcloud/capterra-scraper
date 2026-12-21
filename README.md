@@ -351,7 +351,7 @@ Free Plan Available — [create your API key →](https://www.omkar.cloud/auth/s
 
 Free to download, no signup: [108,726 Capterra product links](https://www.omkar.cloud/downloads/capterra-products-links.json) · [8,399 Capterra category links](https://www.omkar.cloud/downloads/capterra-categories-links.json)
 
-The API serves pre-crawled data that may be a few months old — fine for competitive research, lead generation, and market analysis. If you need the newest reviews across all [108,726 products](https://www.omkar.cloud/downloads/capterra-products-links.json), the full refreshed dataset is available for purchase: [WhatsApp us](https://api.whatsapp.com/send?phone=918178804274&text=I%20want%20to%20buy%20the%20full%20Capterra%20dataset.) or [email us](mailto:happy.to.help@omkar.cloud?subject=Full%20Capterra%20Dataset).
+The API serves pre-crawled data that may be a few months old — fine for competitive research, lead generation, and market analysis. If you need the newest reviews across all [108,726 products](https://www.omkar.cloud/downloads/capterra-products-links.json), the full refreshed dataset is available for purchase: [WhatsApp us](https://www.omkar.cloud/l/capterra-scraper-github-dataset-whatsapp) or [email us](mailto:happy.to.help@omkar.cloud?subject=Full%20Capterra%20Dataset).
 
 ## FAQs
 
@@ -425,7 +425,7 @@ Prefer a walkthrough? Watch the complete API demo:
 Built by developers, for developers — when you reach out, you talk to the engineers who built the API, not a support script. Message us anytime and we'll solve your query within 1 working day.
 
 
-[![Contact Us on WhatsApp about Capterra Scraper](https://raw.githubusercontent.com/omkarcloud/assets/master/images/whatsapp-us.png)](https://api.whatsapp.com/send?phone=918178804274&text=I%20have%20a%20question%20about%20the%20Capterra%20Scraper%20API.)
+[![Contact Us on WhatsApp about Capterra Scraper](https://raw.githubusercontent.com/omkarcloud/assets/master/images/whatsapp-us.png)](https://www.omkar.cloud/l/capterra-scraper-github-whatsapp)
 
 Email: [happy.to.help@omkar.cloud](mailto:happy.to.help@omkar.cloud?subject=Capterra%20Scraper%20API%20Question)
 
