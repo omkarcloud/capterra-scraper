@@ -22,7 +22,7 @@
 
 Capterra Scraper turns any of Capterra's [108,726 product profiles](https://www.omkar.cloud/downloads/capterra-products-links.json) into clean JSON without the headache of blocks or managing proxies. Feed it a product URL and get 40+ fields including the 5-dimension rating breakdown (ease of use, functionality, value for money, customer support, likelihood to recommend), pricing plans, integrations, deployment options, pros/cons, alternatives, and highlighted reviews.
 
-- **Rated Excellent — 4.6 based on 25 reviews** on [Trustpilot](https://www.trustpilot.com/review/omkar.cloud). Our open source work is sponsored by [1000+ devs on GitHub](https://github.com/sponsors/omkarcloud).
+- **Rated Excellent — 4.7 based on 37 reviews** on [Trustpilot](https://www.trustpilot.com/review/omkar.cloud). Our open source work is sponsored by [1000+ devs on GitHub](https://github.com/sponsors/omkarcloud).
 
 [![Try the Capterra Scraper API in the live playground — free, no signup](https://img.shields.io/badge/%E2%96%B6%20Playground-Run%20a%20live%20request%2C%20free-brightgreen?style=for-the-badge)](https://www.omkar.cloud/tools/capterra-scraper/playground?utm_source=github&utm_medium=cpc&utm_content=badge)
 
