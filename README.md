@@ -28,9 +28,9 @@ Capterra Scraper turns any of Capterra's [108,726 product profiles](https://www.
 
 [![Free Plan: 100 requests per month](https://img.shields.io/badge/Free%20tier-100%20requests%2Fmonth-blue?style=for-the-badge)](#pricing)
 
-The same scraper is also available on **Apify** and **RapidAPI**:
+The same scraper is also available on **Apify**:
 
-[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-blue)](https://apify.com/omkar-cloud/capterra-scraper) [![Run on RapidAPI](https://img.shields.io/badge/Run%20on-RapidAPI-blue?logo=rapidapi)](https://rapidapi.com/pradeepbardiya13/api/capterra-scraper)
+[![Run on Apify](https://img.shields.io/badge/Run%20on-Apify-blue)](https://apify.com/omkar-cloud/capterra-scraper)
 
 [![Capterra Scraper API playground — run a live request in your browser, free, no signup](https://raw.githubusercontent.com/omkarcloud/capterra-scraper/master/capterra-scraper-playground.png)](https://www.omkar.cloud/tools/capterra-scraper/playground?utm_source=github&utm_medium=cpc&utm_content=hero-image)
 
